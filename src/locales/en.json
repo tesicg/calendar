@@ -1,0 +1,6 @@
+{
+    "prev": "Prev",
+    "next": "Next",
+    "weekdays": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+    "selectedDate": "Selected Date"
+}
